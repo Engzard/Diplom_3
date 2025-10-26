@@ -4,13 +4,11 @@ class ManeLocators:
     lent_button = (By.CLASS_NAME, "AppHeader_header__linkText__3q_va ml-2")
     window = (By.CLASS_NAME, "Modal_modal__contentBox__sCy8X pt-10 pb-15")
     conform_order = (By.XPATH, "//button[text()='Оформить заказ']")
-    wx = (By.XPATH, '//*[@id="root"]/div/section/div[1]/button/svg')
+    wx = (By.CSS_SELECTOR, 'fill-rule="evenodd"')
     order_number = (By.CLASS_NAME, "Modal_modal__title_shadow__3ikwq Modal_modal__title__2L34m text text_type_digits-large mb-8")
     order_place = (By.CLASS_NAME, "constructor-element__text")
-    owx = (By.XPATH, '//*[@id="root"]/div/section/div[1]/button/svg/path')
 class FeedLocators:
-    all_time_score = (By.XPATH, '//*[@id="root"]/div/main/div/div/div/div[2]/p[2]')
-    today_score = (By.XPATH, '//*[@id="root"]/div/main/div/div/div/div[3]/p[2]')
+    score = (By.CLASS_NAME, "OrderFeed_number__2MbrQ text text_type_digits-large")
     at_work_top = lent_button = (By.CLASS_NAME, "text text_type_digits-default mb-2")
 
 class IngredientLocators:
